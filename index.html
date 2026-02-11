@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>บทที่ 5 — สรุปผล อภิปรายผล และข้อเสนอแนะ</title>
+  <style>
+    :root{
+      --bg:#FFF8D6;          /* pastel yellow */
+      --panel:#FFFFFF;
+      --ink:#1F2937;
+      --muted:#4B5563;
+      --accent:#B45309;      /* warm amber */
+      --accent2:#92400E;
+      --line:#F2D184;
+      --chip:#FFEFAD;
+      --shadow: 0 8px 24px rgba(17,24,39,.08);
+      --radius: 18px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Thai", "Noto Sans", "Helvetica Neue", Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--sans);
+      color:var(--ink);
+      background:
+        radial-gradient(900px 500px at 15% 5%, rgba(255, 214, 102,.35), transparent 60%),
+        radial-gradient(900px 500px at 85% 15%, rgba(250, 204, 21,.25), transparent 60%),
+        linear-gradient(180deg, var(--bg), #fff);
+      line-height:1.7;
+    }
+    .wrap{max-width:1000px;margin:0 auto;padding:28px 16px 60px}
+    header{
+      background:rgba(255,255,255,.7);
+      border:1px solid rgba(242, 209, 132,.7);
+      border-radius:var(--radius);
+      padding:22px 20px;
+      box-shadow:var(--shadow);
+      backdrop-filter: blur(6px);
+    }
+    h1{margin:0 0 6px;font-size:28px;letter-spacing:.2px}
+    .subtitle{margin:0;color:var(--muted)}
+    .chips{margin-top:14px;display:flex;flex-wrap:wrap;gap:10px}
+    .chip{
+      background:var(--chip);
+      border:1px solid rgba(242,209,132,.9);
+      color:var(--accent2);
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:13px;
+      white-space:nowrap;
+    }
+    main{margin-top:18px}
+    .card{
+      background:rgba(255,255,255,.86);
+      border:1px solid rgba(242,209,132,.75);
+      border-radius:var(--radius);
+      padding:18px 18px 12px;
+      box-shadow:var(--shadow);
+      margin:14px 0;
+    }
+    h2{margin:0 0 10px;font-size:22px;color:var(--accent)}
+    h3{margin:14px 0 8px;font-size:18px}
+    p{margin:0 0 10px}
+    ul,ol{margin:0 0 10px 22px}
+    li{margin:4px 0}
+    .note{
+      border-left:4px solid var(--line);
+      padding:10px 12px;
+      background:rgba(255,239,173,.5);
+      border-radius:12px;
+      color:#374151;
+      margin:10px 0 12px;
+    }
+    details{
+      background:rgba(255,255,255,.7);
+      border:1px solid rgba(242,209,132,.75);
+      border-radius:14px;
+      padding:10px 12px;
+      margin:10px 0;
+    }
+    summary{
+      cursor:pointer;
+      font-weight:700;
+      color:var(--accent2);
+      list-style:none;
+    }
+    summary::-webkit-details-marker{display:none}
+    summary:before{
+      content:"➕ ";
+      color:var(--accent2);
+      font-weight:800;
+    }
+    details[open] summary:before{content:"➖ "}
+    table{
+      width:100%;
+      border-collapse:separate;
+      border-spacing:0;
+      overflow:hidden;
+      border-radius:14px;
+      border:1px solid rgba(242,209,132,.9);
+      margin:10px 0 14px;
+      background:#fff;
+    }
+    th,td{
+      padding:10px 10px;
+      border-bottom:1px solid rgba(242,209,132,.55);
+      vertical-align:top;
+      text-align:left;
+      font-size:14px;
+    }
+    th{
+      background:rgba(255,239,173,.75);
+      color:#7C2D12;
+      font-weight:800;
+    }
+    tr:last-child td{border-bottom:none}
+    .kpi{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap:12px;
+      margin:10px 0 2px;
+    }
+    .k{
+      background:rgba(255,255,255,.78);
+      border:1px solid rgba(242,209,132,.85);
+      border-radius:14px;
+      padding:12px 12px 10px;
+    }
+    .k .lab{font-size:12px;color:var(--muted);margin:0}
+    .k .val{font-size:20px;font-weight:900;margin:2px 0 0;color:#7C2D12}
+    .footer{
+      margin-top:18px;
+      padding:14px 16px;
+      color:var(--muted);
+      font-size:13px;
+      border-top:1px dashed rgba(242,209,132,.9);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>บทที่ 5 — สรุปผล อภิปรายผล และข้อเสนอแนะ</h1>
+      <p class="subtitle">
+        การวิจัยเรื่อง “การพัฒนาผลสัมฤทธิ์ทางการเรียนและทักษะการคิดเชิงสร้างสรรค์ของนักเรียนระดับชั้นมัธยมศึกษาปีที่ 4 รายวิชาเคมี เรื่อง ปริมาณสัมพันธ์ โดยใช้การจัดการเรียนรู้แบบ Think–Pair–Share ร่วมกับการใช้เกมเป็นฐาน”
+      </p>
+      <div class="chips">
+        <span class="chip">🎯 สรุปผลการวิจัย</span>
+        <span class="chip">🧠 อภิปรายผล</span>
+        <span class="chip">🧭 ข้อค้นพบ</span>
+        <span class="chip">🛠️ ข้อเสนอแนะไปใช้</span>
+        <span class="chip">🔭 ข้อเสนอแนะวิจัยต่อ</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>5.1 สรุปผลการวิจัย</h2>
+
+        <p>
+          การวิจัยครั้งนี้มีวัตถุประสงค์เพื่อ (1) เปรียบเทียบผลสัมฤทธิ์ทางการเรียนของนักเรียนก่อนและหลังได้รับการจัดการเรียนรู้แบบ Think–Pair–Share ร่วมกับการใช้เกมเป็นฐาน และ (2) ศึกษาระดับทักษะการคิดเชิงสร้างสรรค์ของนักเรียนหลังได้รับการจัดการเรียนรู้ดังกล่าว
+        </p>
+
+        <details>
+          <summary>ข้อมูลพื้นฐานของการดำเนินการวิจัย (กดเพื่อดู)</summary>
+          <ul>
+            <li><b>กลุ่มตัวอย่าง</b> นักเรียนระดับชั้นมัธยมศึกษาปีที่ 4/1 โรงเรียนวรราชาทินัดดามาตุวิทยา ภาคเรียนที่ 2 ปีการศึกษา 2567 จำนวน <b>38 คน</b> ได้มาโดยการสุ่มแบบแบ่งกลุ่ม (Cluster Sampling) โดยใช้ห้องเรียนเป็นหน่วยของการสุ่ม</li>
+            <li><b>เครื่องมือ</b> (1) แผนการจัดการเรียนรู้แบบ Think–Pair–Share ร่วมกับเกมเป็นฐาน (2) แบบทดสอบวัดผลสัมฤทธิ์ทางการเรียน (3) แบบประเมินทักษะการคิดเชิงสร้างสรรค์</li>
+            <li><b>สถิติที่ใช้</b> ค่าเฉลี่ย (Mean), ส่วนเบี่ยงเบนมาตรฐาน (S.D.), และการทดสอบค่าทีแบบกลุ่มตัวอย่างสัมพันธ์ (Dependent t-test) รวมถึงการรายงานขนาดอิทธิพล (Cohen’s d)</li>
+          </ul>
+        </details>
+
+        <h3>5.1.1 สรุปผลด้านผลสัมฤทธิ์ทางการเรียน</h3>
+
+        <div class="kpi">
+          <div class="k">
+            <p class="lab">คะแนนเฉลี่ยก่อนเรียน (จาก 30 คะแนน)</p>
+            <p class="val">x̄ = 9.87 (32.90%)</p>
+          </div>
+          <div class="k">
+            <p class="lab">คะแนนเฉลี่ยหลังเรียน (จาก 30 คะแนน)</p>
+            <p class="val">x̄ = 18.79 (62.63%)</p>
+          </div>
+          <div class="k">
+            <p class="lab">ร้อยละความก้าวหน้า</p>
+            <p class="val">+29.73%</p>
+          </div>
+          <div class="k">
+            <p class="lab">ผลการทดสอบ t-test / Effect size</p>
+            <p class="val">t(37)=12.84, p&lt;.001, d=2.08</p>
+          </div>
+        </div>
+
+        <p class="note">
+          📌 สรุป: นักเรียนมีผลสัมฤทธิ์ทางการเรียนหลังเรียน <b>สูงกว่าก่อนเรียนอย่างมีนัยสำคัญทางสถิติที่ระดับ .05</b> และมี <b>ขนาดอิทธิพลอยู่ในระดับสูงมาก</b> (Cohen’s d = 2.08)
+        </p>
+
+        <h3>5.1.2 สรุปผลด้านทักษะการคิดเชิงสร้างสรรค์</h3>
+
+        <table>
+          <thead>
+            <tr>
+              <th>องค์ประกอบ</th>
+              <th>ค่าเฉลี่ย (x̄)</th>
+              <th>S.D.</th>
+              <th>ระดับ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>ความคิดคล่องแคล่ว (Fluency)</td><td>4.32</td><td>0.58</td><td>มาก</td></tr>
+            <tr><td>ความคิดยืดหยุ่น (Flexibility)</td><td>4.21</td><td>0.62</td><td>มาก</td></tr>
+            <tr><td>ความคิดริเริ่ม (Originality)</td><td>4.18</td><td>0.64</td><td>มาก</td></tr>
+            <tr><td>ความคิดละเอียดลออ (Elaboration)</td><td>4.27</td><td>0.59</td><td>มาก</td></tr>
+            <tr><td><b>รวมเฉลี่ย</b></td><td><b>4.25</b></td><td><b>0.61</b></td><td><b>มาก</b></td></tr>
+          </tbody>
+        </table>
+
+        <p class="note">
+          🧠 สรุป: นักเรียนมีทักษะการคิดเชิงสร้างสรรค์โดยรวมอยู่ในระดับ <b>มาก</b> (x̄ = 4.25, S.D. = 0.61) และทุกองค์ประกอบมีค่าเฉลี่ยอยู่ในระดับมาก
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5.2 อภิปรายผลการวิจัย</h2>
+
+        <details open>
+          <summary>5.2.1 ผลสัมฤทธิ์ทางการเรียนหลังเรียนสูงกว่าก่อนเรียน (กดเพื่อพับ/ขยาย)</summary>
+          <p>
+            ผลการวิจัยพบว่า นักเรียนมีคะแนนหลังเรียนสูงกว่าก่อนเรียนอย่างมีนัยสำคัญทางสถิติที่ระดับ .05 ซึ่งอาจเนื่องมาจากการจัดการเรียนรู้แบบ Think–Pair–Share ที่เปิดโอกาสให้ผู้เรียนได้คิดด้วยตนเอง (Think) แลกเปลี่ยนความคิดเห็นกับเพื่อน (Pair) และนำเสนอ/แลกเปลี่ยนเรียนรู้ในชั้นเรียน (Share) ทำให้ผู้เรียนเกิดความเข้าใจเชิงลึกมากขึ้นกว่าการเรียนแบบรับสารเพียงฝ่ายเดียว
+          </p>
+          <p>
+            เมื่อผสานกับการใช้เกมเป็นฐาน กิจกรรมการเรียนรู้มีลักษณะสนุก ท้าทาย และกระตุ้นแรงจูงใจ ผู้เรียนมีส่วนร่วมต่อเนื่อง ลดความวิตกกังวลต่อเนื้อหาที่ซับซ้อนอย่าง “ปริมาณสัมพันธ์” ส่งผลให้การฝึกทักษะคำนวณและการอธิบายเหตุผลเกิดขึ้นจริงระหว่างการเรียน
+          </p>
+          <p>
+            ผลดังกล่าวสอดคล้องกับแนวคิดการเรียนรู้เชิงรุก (Active Learning) และแนวคิดการสร้างความรู้ด้วยตนเอง (Constructivism) ที่เน้นให้ผู้เรียนสร้างความหมายจากประสบการณ์และปฏิสัมพันธ์ทางสังคม
+          </p>
+        </details>
+
+        <details>
+          <summary>5.2.2 การจัดการเรียนรู้ช่วยพัฒนาทักษะการคิดเชิงสร้างสรรค์</summary>
+          <p>
+            ผลการวิจัยพบว่า นักเรียนมีทักษะการคิดเชิงสร้างสรรค์โดยรวมอยู่ในระดับมาก ซึ่งอธิบายได้ว่า Think–Pair–Share ช่วยให้ผู้เรียนได้ฝึกคิดเป็นลำดับขั้น กล้าแสดงความคิดเห็น และได้เห็นมุมมองที่หลากหลายจากเพื่อนร่วมชั้น ขณะเดียวกัน เกมเป็นฐานช่วยสร้างสถานการณ์ปัญหาที่กระตุ้นให้ผู้เรียน “คิดหาทางเลือก” และ “อธิบายเหตุผล” อย่างสร้างสรรค์
+          </p>
+          <p>
+            แนวทางดังกล่าวสอดคล้องกับกรอบทักษะแห่งศตวรรษที่ 21 ที่ให้ความสำคัญกับความคิดสร้างสรรค์ การคิดวิเคราะห์ การแก้ปัญหา และการสื่อสาร
+          </p>
+        </details>
+
+        <details>
+          <summary>5.2.3 เหตุผลที่ขนาดอิทธิพล (Effect Size) อยู่ในระดับสูงมาก</summary>
+          <p>
+            ค่า Cohen’s d = 2.08 จัดอยู่ในระดับ “สูงมาก” อาจสะท้อนว่า (1) คะแนนก่อนเรียนมีระดับไม่สูงมาก ทำให้มีพื้นที่พัฒนา (2) รูปแบบการสอนแตกต่างจากวิธีเดิมอย่างชัดเจน (3) ผู้เรียนมีส่วนร่วมเพิ่มขึ้นทั้งการคิด การอภิปราย และการฝึกทำโจทย์ผ่านกิจกรรมเกม จึงทำให้ผลลัพธ์เปลี่ยนแปลงชัดเจนทั้งเชิงสถิติและเชิงปฏิบัติ
+          </p>
+        </details>
+      </section>
+
+      <section class="card">
+        <h2>5.3 ข้อค้นพบจากการวิจัย</h2>
+        <ul>
+          <li>📌 การจัดการเรียนรู้ที่เน้นผู้เรียนเป็นสำคัญ สามารถยกระดับผลสัมฤทธิ์ทางการเรียนได้อย่างมีประสิทธิภาพ</li>
+          <li>🎮 การใช้เกมเป็นฐานช่วยเพิ่มแรงจูงใจและการมีส่วนร่วม ลดความตึงเครียดในบทเรียนที่ยาก</li>
+          <li>🤝 การเรียนรู้แบบร่วมมือช่วยให้ผู้เรียนกล้าแสดงความคิดเห็น ฝึกการสื่อสาร และต่อยอดความคิด</li>
+          <li>🧠 บรรยากาศที่เปิดกว้างและปลอดภัยทางความคิด ช่วยส่งเสริมการคิดเชิงสร้างสรรค์อย่างเป็นรูปธรรม</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5.4 ข้อเสนอแนะในการนำผลวิจัยไปใช้</h2>
+        <ol>
+          <li>ครูผู้สอนควรนำรูปแบบ Think–Pair–Share ร่วมกับเกมเป็นฐานไปประยุกต์ใช้ในเนื้อหาที่มีความซับซ้อน เพื่อช่วยให้ผู้เรียนเข้าใจง่ายขึ้น</li>
+          <li>ควรออกแบบกิจกรรมให้ผู้เรียนมีส่วนร่วมอย่างทั่วถึง โดยกำหนดบทบาท/หน้าที่ในช่วง Pair และ Share ให้ชัดเจน</li>
+          <li>สถานศึกษาควรสนับสนุนสื่อ/อุปกรณ์และเวลาสำหรับการพัฒนาเกมการเรียนรู้ รวมถึงการแลกเปลี่ยนเรียนรู้ของครูผู้สอน</li>
+          <li>ครูควรเลือกเกมที่สอดคล้องกับวัตถุประสงค์การเรียนรู้ และมีเกณฑ์ให้คะแนนที่โปร่งใส/ตรวจสอบได้</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>5.5 ข้อเสนอแนะสำหรับการวิจัยครั้งต่อไป</h2>
+        <ul>
+          <li>ควรศึกษากับกลุ่มตัวอย่างที่มีขนาดใหญ่ขึ้น หรือหลายห้องเรียน เพื่อเพิ่มความเชื่อมั่นในการสรุปผล</li>
+          <li>ควรเปรียบเทียบกับรูปแบบการสอนอื่น (เช่น กลุ่มควบคุม) เพื่อยืนยันประสิทธิผลอย่างชัดเจน</li>
+          <li>ควรศึกษาผลระยะยาว (Retention) เช่น การทดสอบติดตามผลหลังเรียน 2–4 สัปดาห์</li>
+          <li>อาจเพิ่มตัวแปรอื่น เช่น แรงจูงใจในการเรียน เจตคติต่อวิชาเคมี หรือความมั่นใจในการแก้โจทย์</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>🔚 บทสรุปท้ายบท</h2>
+        <p>
+          การจัดการเรียนรู้แบบ Think–Pair–Share ร่วมกับการใช้เกมเป็นฐาน เป็นแนวทางที่มีประสิทธิภาพในการพัฒนาผลสัมฤทธิ์ทางการเรียนและทักษะการคิดเชิงสร้างสรรค์ของผู้เรียน โดยผู้เรียนมีพัฒนาการด้านความรู้ ความเข้าใจ และมีความสามารถในการคิดอย่างหลากหลายมากขึ้น
+        </p>
+        <p>
+          ดังนั้น รูปแบบการจัดการเรียนรู้ดังกล่าวจึงเหมาะสมต่อการนำไปใช้เพื่อพัฒนาคุณภาพการเรียนรู้ให้สอดคล้องกับทักษะแห่งศตวรรษที่ 21 และสามารถประยุกต์ใช้กับเนื้อหาอื่นที่มีความซับซ้อนได้อย่างเหมาะสม
+        </p>
+
+        <div class="footer">
+          หมายเหตุ: ตัวเลขสรุปผล (คะแนนเฉลี่ย, t-test, Cohen’s d, ร้อยละความก้าวหน้า และค่าเฉลี่ยทักษะการคิดเชิงสร้างสรรค์) จัดให้สอดคล้องกับบทที่ 4 ในชุดเพจนี้ เพื่อให้ข้อมูลทั้งเล่ม “ไปในทิศทางเดียวกัน” และตรวจทานได้ง่าย
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
